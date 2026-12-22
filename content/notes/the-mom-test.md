@@ -42,7 +42,7 @@ Talking to customers is hard. We know we *ought* to talk to customers. But even 
 Never ask anyone whether your business is a good idea.
 > The Mom Test is a set of simple rules for crafting good questions that even your mom can't lie to you about.
 
-### Failing the mom test
+### Failing The Mom Test
 + You lead the customer along and force them into particular responses.
 + The customer has no room to tell you the truth.
 + The customer wants to protect your feelings.
@@ -170,7 +170,7 @@ It's called The Mom Test because it leads to questions that even your mom can't 
         - You can discard later when you get better at asking good questions and as you get to know the industry.
     - *Rule of thumb*: People want to help you, but will rarely do so unless you give them an excuse to do so.
 
-### Using the mom test
+### Using The Mom Test
 You'll notice that none of the good questions were about asking what you should build.  One of the recurring "criticisms" about talking to customers is that you're abdicating your creative vision and building your product by committee.
 > Given that people don’t know what they want, that wouldn't be a terribly effective approach. Deciding what to build is your job
 
