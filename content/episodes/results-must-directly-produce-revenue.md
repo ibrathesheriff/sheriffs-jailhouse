@@ -3,7 +3,7 @@ title: "Results Must Directly Produce Revenue"
 date: 2026-12-24T14:12:03+02:00
 draft: false
 author: ibrathesheriff
-description: "This is a episode about..."
+description: "An insight on the importance of ensuring your work contributes to revenue."
 categories:
 - breaking-computers
 - hardware
